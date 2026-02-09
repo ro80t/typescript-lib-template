@@ -28,7 +28,7 @@
 		"@types/jest": "^30.0.0",
 		"@types/node": "^24.0.1",
 		"bun": "^1.2.13",
-		"eslint": "^9.26.0",
+		"eslint": "^10.0.0",
 		"eslint-config-prettier": "^10.1.5",
 		"globals": "^16.1.0",
 		"jest": "^30.0.0",
